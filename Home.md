@@ -31,7 +31,7 @@ Choose your installation path, then configure:
 | 2 | [[Installation via Binary (Windows & Linux)\|Installation-via-Binary-Windows-Linux]] | Direct binary, no Docker / no Node.js |
 | 3 | [[Installation via npm\|Installation-via-npm]] | Easiest on laptop, Termux, dev machines |
 | 4 | [[Configuration Reference (example.config.json)\|Configuration-Reference]] | Full explanation of every config key |
-| 5 | [[Free Blog API (Simple Tasks)|Free-Blog-API]] | Free endpoint for simple tasks + function calling |
+| 5 | [[Free Blog API (Simple Tasks)\|Free-Blog-API]] | Free endpoint for simple tasks + function calling |
 
 > **New here?** Start with [[Installation via npm\|Installation-via-npm]] for a 2-minute setup, or [[Installation via Docker\|Installation-via-Docker]] for a permanent server deployment.
 
